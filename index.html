@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colloseum Concrete</title>
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Firebase SDKs -->
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+  <link rel="icon" href="Logo.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">
+        <div class="logo"></div>
+        <h1>Colloseum Concrete</h1>
+      </a>
+      <nav class="nav-links">
+        <a href="#intro">Home</a>
+        <a href="#benefits">Benefits</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#Reviews">Awareness & Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="intro">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">Innovation Project</span>
+        <h2 class="title">Building Smarter: The Future of Concrete</h2>
+        <p class="subtitle">Discover how self-healing concrete is revolutionizing infrastructure by repairing itself—saving time, money, and the planet.</p>
+        <div class="hero-actions">
+          <a class="primary" href="#benefits">Learn More</a>
+          <a class="primary" href="#Reviews">Get Involved</a>
+          <a class="primary" href="#contact">Contact Us</a> 
+        </div>
+      </div>
+      <div class="hero-art" style="padding:0; border:none; box-shadow:none;">
+        <img src="colloseum.png" alt="COLLOSEUM CONCRETE Logo" style="width:100%; height:auto; object-fit:fill;" />
+      </div>
+    </div>
+  </section>
+  <section id="Problem">
+    <div class="wrap">
+      <h2 class="section-title">The Problem</h2>
+      <p class="section-lead">The Problem: Concrete infrastructure is susceptible to cracking. These cracks allow water and
+chemicals to get in, corroding the steel reinforcement inside and leading to structural failure. This
+decay is often imperceptible until it becomes a safety hazard and extremely expensive to fix.</p>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Current Handling</h3>
+          <p class="meta">Current Handling: The current solution is largely reaction-based and manual. Engineers perform
+periodic visual inspections. When cracks are found, repairs are done manually by crews who must:
+▪ Close traffic for roads and bridges
+▪ Manually clean and prepare the cracks.
+▪ Inject sealants by hand.
+▪ This process is slow, expensive, labor-intensive, and disruptive.</p>
+        <div class="card">
+          <h3>Healing Process</h3>
+          <p class="meta">When a crack is detected, the system releases a limestone and vinegar mixture into the damaged area. The chemical reaction fills the crack and hardens within minutes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Benefits Section -->
+  <section id="benefits">
+    <div class="wrap">
+      <h2 class="section-title">Why Self-Healing Concrete Matters</h2>
+      <p class="section-lead">This solution addresses a critical modern problem: crumbling bridges, roads, and buildings. By making
+concrete that repairs itself, we can cut maintenance costs, reduce construction waste, and create more
+durable infrastructure.</p>
+      <div class="grid cols-3">
+        <div class="card">
+          <h3>More info</h3>
+          <p class="meta">Our project revives an ancient Roman innovation: self-healing concrete. By embedding smart sensors
+and automated repair systems into concrete, we can help infrastructure last longer while reducing repair
+costs and environmental impact.</p>
+        </div>
+        <div class="card">
+          <h3>Eco-Friendly</h3>
+          <p class="meta">Reduces waste and lowers carbon footprint by minimizing repairs.</p>
+        </div>
+        <div class="card">
+          <h3>Cost-Effective</h3>
+          <p class="meta">Minimizes maintenance and repair expenses over time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works">
+    <div class="wrap">
+      <h2 class="section-title">How It Works</h2>
+      <p class="section-lead">During construction, a network of micro-tubes and reservoirs filled with a lime-based healing agent
+would be embedded in the concrete, along with a grid of vibration sensors.</p>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Detection</h3>
+          <p class="meta">Upon damage, a crack in concrete creates high-frequency vibrations.
+            <br>
+❑ Sensing & Response: The nearest sensor detects the vibration and signals a central control unit,
+which activates a small, targeted pump.
+<br>
+❑ The pump delivers the healing agent through the micro-tubes directly to the site of the crack, where
+it reacts to form a seal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Awareness & Reviews Section -->
+  <section id="contact">
+    <div class="wrap">
+      <h2 class="section-title">Join the Movement</h2>
+      <p class="section-lead">Share your thoughts, reviews, or questions about self-healing concrete. Your message will appear publicly below.</p>
+
+      <form class="card" id="contactForm">
+        <input type="text" name="name" id="name" placeholder="Your Name" required />
+        <textarea name="message" id="message" rows="3" placeholder="Your Message" required></textarea>
+        <button class="primary" type="submit">Post Message</button>
+      </form>
+
+      <!-- Message Display Area -->
+      <div id="messages" class="message-bubbles">
+        <!-- Messages will be dynamically inserted here -->
+      </div>
+    </div>
+  </section>
+
+  
+  
+  <!-- External JS -->
+  <script src="form-handler.js"></script>
+  <h3>If you have any question or want to learn more Contact us at (Put email)</h3>
+  <h3>Donate to us at (Venmo user)</h3>
+</body>
+</html>
